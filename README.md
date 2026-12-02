@@ -29,7 +29,7 @@
 - **Automation & Infrastructure as Code (IaC)** – Terraform, Powershell
 - **DevSecOps & CI/CD Security** – GitHub Actions, Azure DevOps, GitHub, SonarCloud, Snyk, OWASP ZAP, Jira, Docker, Azure Kubernetes Service (AKS), Azure Container Registry (ACR)
 
-## Certifications
+## 🥇 Certifications
 
 <div align="left">
 
