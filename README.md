@@ -69,7 +69,7 @@ Through these projects, I aim to demonstrate my ability to:
 - Explore security monitoring, threat detection, investigation, and incident response.
 - Apply cloud security controls and governance practices to support compliance requirements.
 
-## Featured Projects
+## 💻 Featured Projects
 
 ### 01 — [Deploy Static Website on Azure with Terraform](https://github.com/adetutudeborah/deploy-static-website-on-azure-with-terraform)
 
