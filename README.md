@@ -121,7 +121,7 @@ Built a hands-on Security Operations Center (SOC) lab using Microsoft Sentinel a
 
 ---
 
-### 06 — [Microsoft Identity and Access Management]()
+### 06 — [Microsoft Identity and Access Management](https://github.com/adetutudeborah/microsoft-identity-and-access-management)
 
 **Project Status:** In Progress
 
