@@ -1,8 +1,8 @@
 ## Hello there! ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) I am Adetutu Oluwasanmi
 
-**` Security Engineer `**
+**`Cloud Security Engineer `**
 
-**Cloud Security Engineer | Azure Security Engineer | Cloud Security Operations (SecOps)**
+**Microsoft Azure Security | Cloud Infrastructure Security | Identity & Access Management | Cloud Security Operations**
 
 ## Connect with me  
 <div align="left">
@@ -24,9 +24,9 @@
 
 - **Cloud Infrastructure** – Microsoft Azure, AWS, Azure VMs, Virtual Networks, Storage, App Services
 - **Network Security** – Azure Firewall, Network Security Groups (NSGs), Web Application Firewall (WAF), DDoS Protection
-- **Cloud Security Operations** – Microsoft Defender XDR, Microsoft Sentinel, Defender for Cloud, Azure Monitor, Log Analytics, KQL, Threat Detection, Incident Response, SOAR
 - **Identity & Access Management (IAM)** – Microsoft Entra ID, Hybrid Identity, Conditional Access, MFA, RBAC, PAM
-- **Automation & Infrastructure as Code (IaC)** – Terraform, Azure Resource Manager (ARM) Templates
+- **Cloud Security Operations** – Microsoft Defender XDR, Microsoft Sentinel, Defender for Cloud, Azure Monitor, Log Analytics, KQL, Threat Detection, Incident Response, SOAR
+- **Automation & Infrastructure as Code (IaC)** – Terraform, Powershell
 - **DevSecOps & CI/CD Security** – GitHub Actions, Azure DevOps, GitHub, SonarCloud, Snyk, OWASP ZAP, Jira, Docker, Azure Kubernetes Service (AKS), Azure Container Registry (ACR)
 
 ## Certifications
@@ -57,7 +57,7 @@
 
 ## ☁️ Cloud Security Projects
 
-This section highlights my hands-on projects in Microsoft Azure and AWS, focusing on cloud security engineering, identity governance, threat detection, infrastructure automation, DevSecOps practices, and Compliance
+This section highlights my hands-on projects in Microsoft Azure and AWS, focusing on cloud security engineering, identity security, threat detection, infrastructure automation, DevSecOps practices, and Compliance.
 
 Through these projects, I aim to demonstrate my ability to:
 
@@ -69,15 +69,70 @@ Through these projects, I aim to demonstrate my ability to:
 - Explore security monitoring, threat detection, investigation, and incident response.
 - Apply cloud security controls and governance practices to support compliance requirements.
 
-### Featured Projects
+## Featured Projects
 
-| Project | Tools Used | Objectives |
-|---|---|---|
-| [Deploy Static Website on Azure with Terraform](https://github.com/adetutudeborah/deploy-static-website-on-azure-with-terraform) | Microsoft Azure, Terraform | Automated the deployment of a static website on Azure using Terraform Infrastructure as Code (IaC). |
-| [CI/CD Pipeline with Azure DevOps, ACR, and AKS](https://github.com/adetutudeborah/ci-cd-pipeline-azure-devops-acr-aks) | Azure DevOps, Azure Container Registry (ACR), Azure Kubernetes Service (AKS), Docker | Implemented a CI/CD pipeline to automate application builds, container image management, and deployment to AKS. |
-| [DevSecOps Pipeline with Azure DevOps](https://github.com/adetutudeborah/devsecops-pipeline-azure-devops) | Microsoft Azure, Azure DevOps, Azure Repos, SonarQube Cloud, Snyk, OWASP ZAP, Jira | Integrated security practices into the CI/CD pipeline to support automated security checks and improve application security throughout the software delivery lifecycle. |
-| [Threat Modeling an E-Commerce Application Using Microsoft TMT](https://medium.com/@adetutuoluwasanmi/a-practical-guide-to-threat-modelling-from-fundamentals-to-real-world-application-42a08deed652) | Microsoft Threat Modeling Tool (TMT), Data Flow Diagrams (DFDs), STRIDE | Analyzed an e-commerce application's architecture to identify assets, map data flows, define trust boundaries, identify potential threats, and recommend mitigation strategies to support secure-by-design development. |
-| [Microsoft Sentinel & Defender XDR SOC Lab](https://github.com/adetutudeborah/microsoft-sentinel-defender-xdr-soc) | Microsoft Sentinel, Microsoft Defender XDR, Azure Log Analytics, KQL, Microsoft Defender Threat Intelligence, MITRE ATT&CK | Built a hands-on SOC lab to explore security telemetry, threat intelligence, MITRE ATT&CK coverage, incident automation, and watchlist integration for security monitoring, investigation, and threat detection. |
+### 01 — [Deploy Static Website on Azure with Terraform](https://github.com/adetutudeborah/deploy-static-website-on-azure-with-terraform)
+
+**Infrastructure as Code (IaC) · Azure Deployment · Cloud Automation**
+
+Built an automated infrastructure deployment solution using Terraform to provision and configure the resources required to host a static website on Microsoft Azure. Used Infrastructure as Code (IaC) to streamline resource management, improve deployment consistency, and simplify infrastructure provisioning.
+
+**Tools & Technologies:** Microsoft Azure, Terraform, Infrastructure as Code (IaC).
+
+---
+
+### 02 — [CI/CD Pipeline with Azure DevOps, ACR, and AKS](https://github.com/adetutudeborah/ci-cd-pipeline-azure-devops-acr-aks)
+
+**CI/CD · Containerization · Kubernetes · Azure DevOps**
+
+Built an end-to-end CI/CD pipeline using Azure DevOps to automate application builds, Docker image creation, and deployment to Azure Kubernetes Service (AKS). Integrated Azure Container Registry (ACR) for container image management, enabling a streamlined and repeatable application delivery process.
+
+**Tools & Technologies:** Azure DevOps, Azure Container Registry (ACR), Azure Kubernetes Service (AKS), Docker.
+
+---
+
+### 03 — [DevSecOps Pipeline with Azure DevOps](https://github.com/adetutudeborah/devsecops-pipeline-azure-devops)
+
+**DevSecOps · CI/CD Security · Vulnerability Scanning · Secure Software Delivery**
+
+Built a DevSecOps pipeline using Azure DevOps, integrating automated security testing into the software development lifecycle. Implemented SonarQube Cloud for code quality and static analysis, Snyk for vulnerability scanning, and OWASP ZAP for dynamic application security testing. Integrated Jira to support issue tracking and security remediation throughout the delivery process.
+
+**Tools & Technologies:** Microsoft Azure, Azure DevOps, Azure Repos, SonarQube Cloud, Snyk, OWASP ZAP, Jira.
+
+---
+
+### 04 — [Threat Modeling an E-Commerce Application Using Microsoft TMT](https://medium.com/@adetutuoluwasanmi/a-practical-guide-to-threat-modelling-from-fundamentals-to-real-world-application-42a08deed652)
+
+**Threat Modeling · STRIDE · Secure-by-Design · Application Security**
+
+Built a threat model for an e-commerce application using Microsoft Threat Modeling Tool (TMT). Created Data Flow Diagrams (DFDs) to map the application architecture, identify assets, establish trust boundaries, and analyze potential attack surfaces. Applied the STRIDE methodology to identify security threats and recommend mitigation strategies to support secure-by-design development.
+
+**Tools & Technologies:** Microsoft Threat Modeling Tool (TMT), Data Flow Diagrams (DFDs), STRIDE methodology.
+
+---
+
+### 05 — [Microsoft Sentinel & Defender XDR SOC Lab](https://github.com/adetutudeborah/microsoft-sentinel-defender-xdr-soc)
+
+**Security Operations · Threat Detection · SIEM · Incident Investigation**
+
+Built a hands-on Security Operations Center (SOC) lab using Microsoft Sentinel and Microsoft Defender XDR to explore security monitoring, threat detection, and incident investigation. Integrated Azure Log Analytics, KQL, Microsoft Defender Threat Intelligence, and MITRE ATT&CK to investigate security telemetry, analyze threats, explore attack techniques, and implement watchlists and incident automation.
+
+**Tools & Technologies:** Microsoft Sentinel, Microsoft Defender XDR, Azure Log Analytics, Kusto Query Language (KQL), Microsoft Defender Threat Intelligence, MITRE ATT&CK.
+
+---
+
+### 06 — [Microsoft Identity and Access Management]()
+
+**Project Status:** In Progress
+
+**Identity & Access Management · Hybrid Identity · Active Directory · Microsoft Entra ID**
+
+Building a practical, scenario-based Identity and Access Management (IAM) portfolio focused on designing, implementing, administering, automating, and securing enterprise identity solutions using Windows Server Active Directory Domain Services (AD DS) and Microsoft Entra ID.
+
+Exploring hybrid identity integration, identity lifecycle management (Joiner-Mover-Leaver), Multi-Factor Authentication (MFA), Conditional Access, Role-Based Access Control (RBAC), Privileged Access Management (PAM), Single Sign-On (SSO), Self-Service Password Reset (SSPR), Identity Governance, and PowerShell automation. The project demonstrates practical approaches to streamlining identity administration and strengthening enterprise access security.
+
+**Tools & Technologies:** Windows Server, Active Directory Domain Services (AD DS), Microsoft Entra Cloud Sync, Microsoft Entra ID, Windows PowerShell.
+
 
 ## ✍️ Writing & Knowledge Sharing
 
